@@ -11,9 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/serevon/serevon/blob/main/docs/rfc/0001-serevon-v1.md">Design</a> ·
+  <a href="https://github.com/serevon/serevon">Repository</a> ·
   <a href="https://github.com/orgs/serevon/projects/1">Project board</a> ·
-  <a href="https://github.com/serevon/serevon/blob/main/CONTRIBUTING.md">Contributing</a> ·
   <a href="https://github.com/serevon/serevon/discussions">Discussions</a>
 </p>
 
